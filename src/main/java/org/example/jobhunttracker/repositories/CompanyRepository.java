@@ -11,5 +11,5 @@ public interface CompanyRepository extends JpaRepository<Company, Long> {
 
     boolean existsByNameIgnoreCase(String name);
 
-    Optional<Company> findByNameContainingIgnoreCase(String name);
+    List<Company> findByNameContainingIgnoreCase(String name);
 }
