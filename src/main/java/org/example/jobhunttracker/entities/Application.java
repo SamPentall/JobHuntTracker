@@ -22,7 +22,8 @@ public class Application {
 
     private String dateApplied;
 
-    private String jobPostingURL;
+    @Column(nullable = false, unique = true)
+    private String sourceURL;
 
     @ManyToOne
     @JoinColumn(name = "company_id", nullable = false)
